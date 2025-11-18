@@ -4,7 +4,7 @@ import HomePage from './pages/HomePage';
 import JobCreationPage from './pages/JobCreationPage';
 import Header from './components/layout/Header';
 import Footer from './components/layout/Footer';
-import ChatBot from './components/shared/ChatBot';
+// import ChatBot from './components/shared/ChatBot';
 import { JobProvider } from './contexts/JobContext';
 
 function App() {
@@ -20,7 +20,7 @@ function App() {
             </Routes>
           </main>
           <Footer />
-          <ChatBot />
+          {/* <ChatBot /> */}
         </div>
       </Router>
     </JobProvider>

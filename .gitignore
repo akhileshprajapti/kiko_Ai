@@ -4,6 +4,5 @@
 # Build files
 frontend/dist/
 backend/dist/
-
 # Environment files
 *.env
